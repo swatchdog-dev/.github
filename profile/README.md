@@ -1,7 +1,5 @@
 ![Swatchdog Banner](swatchdog-github-banner.svg)
 
-# swatchdog
-
 > The drift check for AI-built apps.
 
 swatchdog is a free MCP tool your agent calls on its own UI code. It checks every color, radius, spacing, font and type value against your design tokens and returns the exact token to use instead.
