@@ -1,3 +1,5 @@
+![Swatchdog Banner](swatchdog-github-banner.svg)
+
 # swatchdog
 
 > The drift check for AI-built apps.
